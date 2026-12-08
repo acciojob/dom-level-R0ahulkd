@@ -1,5 +1,5 @@
 //your JS code here. If required.
-let elem = document.getElementById(level);
+let elem = document.getElementById("level");
 let level = 1;
 
 if (!elem) {
