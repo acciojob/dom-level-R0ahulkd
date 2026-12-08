@@ -1,13 +1,13 @@
 //your JS code here. If required.
-let element = document.getElementById(level);
+let elem = document.getElementById(level);
 let level = 1;
 
-if (!element) {
+if (!elem) {
     return -1;
 }
 
-while (element !== document.documentElement) {
-	element = element.parentElement;
+while (elem !== document.documentElement) {
+	elem = elem.parentElement;
 	level++;
 }
 
